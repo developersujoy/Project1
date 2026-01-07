@@ -18,6 +18,7 @@
     font-size: 20px;
     font-weight: bold;
     font-family: inherit;
+    cursor:pointer;
 
  }
 
@@ -25,12 +26,15 @@
 
  .head-section{
     background-color: #FFF8F3;
+    background:url('../images/developer.png'), url('../images/header_bg.png'), #FFF8F3;
+    background-position: left 35px center, right  bottom;
+    background-repeat: no-repeat;
     padding-top: 45px;
 
  }
   nav{
     width:71%;
-    max-width:1140px;
+    max-width:1200px;
     border: 1px  black;
     margin: 0 auto;
     display:flex;
@@ -62,4 +66,70 @@
     font-size: 20px;
     
 }
+#under-header{
+    width:1450px;
+    display:flex;
+    margin:13px 38px 13px 385px;
+    justify-content: space-between;
+    align-items: center;
+}
 
+.images img {
+    height: 676px;
+    width: 584px;
+    vertical-align: middle;
+    
+
+}
+
+.texts h3{
+    font-size: 45px ;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+.texts h2 {
+    font-size: 85px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+.texts{
+    max-width: 585px;
+}
+.texts p{
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 28px;
+    margin-bottom: 35px;
+    color: #757575;
+
+}
+.sp {
+    display: flex;
+    gap:30px; }
+    
+    #about-section{
+       padding-top: 114px;
+    }
+.about-container{
+    width:71%;
+    max-width: 1200px;
+    margin: 0 auto;
+    background-color: #FFF8F3;
+    padding: 131px 157px;
+    text-align: center;
+}
+.about-heading h3{
+    font-size: 35px;
+    font-weight: 700;
+    margin-bottom:30px
+}
+.about-p p{
+    font-size: 18px;
+    font-weight: 400;
+    color:#757575;
+    margin-bottom: 30px
+}
+.info{
+    display: flex;
+    justify-content: space-around;
+}
