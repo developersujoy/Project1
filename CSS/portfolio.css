@@ -27,7 +27,7 @@
  .head-section{
     background-color: #FFF8F3;
     background:url('../images/developer.png'), url('../images/header_bg.png'), #FFF8F3;
-    background-position: left 35px center, right  bottom;
+    background-position: left 35px center, right   bottom;
     background-repeat: no-repeat;
     padding-top: 45px;
 
@@ -66,10 +66,11 @@
     font-size: 20px;
     
 }
-#under-header{
-    width:1450px;
-    display:flex;
-    margin:13px 38px 13px 385px;
+#under-header {
+    width: 71%;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
     justify-content: space-between;
     align-items: center;
 }
@@ -77,9 +78,7 @@
 .images img {
     height: 676px;
     width: 584px;
-    vertical-align: middle;
-    
-
+    vertical-align: middle;   
 }
 
 .texts h3{
@@ -127,9 +126,76 @@
     font-size: 18px;
     font-weight: 400;
     color:#757575;
-    margin-bottom: 30px
+    margin-bottom: 30px;
+    
 }
 .info{
     display: flex;
     justify-content: space-around;
+}
+#services {
+    margin-top: 124px;
+    margin-bottom: 124px;
+}
+
+#services .service-card{
+    width: 71%;
+        max-width: 1200px;
+        margin: 0 auto;
+        
+       
+}
+.servie-details{
+    margin-left: 156px;
+    margin-right: 156px;
+
+}
+.service-card .service-iconbox{
+    display: flex;
+    
+    gap:20px;
+    justify-content: space-between;
+    
+    
+
+
+}
+.servie-details h3{
+    font-size: 35px;
+    font-weight: 700;
+    margin-bottom: 30px;
+    text-align:center;
+}
+.servie-details p {
+    font-size: 18px;
+    font-weight: 400;
+    color: #757575;
+    text-align: center;
+    margin-bottom: 50px;
+    margin-left: 131px;
+    
+    
+}
+.service-iconbox div{
+    border-radius: 5px;
+    
+    width:267px;
+    padding: 20px;
+    background-color: white;
+    box-shadow: 7px 3px 12px rgb(161, 159, 159);
+    
+    
+}
+.service-iconbox div h3{
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 30px;
+}
+
+.service-iconbox div p {
+    font-size: 16px;
+    font-weight: 400;
+    margin-top: 30px;
+    color: #757575;
+
 }
